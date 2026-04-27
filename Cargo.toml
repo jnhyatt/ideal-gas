@@ -1,0 +1,10 @@
+[package]
+name = "ideal-gas"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bevy = "0.18"
+bevy_egui = "0.39"
+bevy_transform_interpolation = "0.4.0"
+rand = "0.9"
